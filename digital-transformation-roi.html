@@ -81,7 +81,7 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "디지털 혁신 ROI: 인적 및 재무 영향 측정",
+        "headline": "혁신 ROI 측정",
         "author": {
             "@type": "Person",
             "@id": "https://meltke.com/#person",
@@ -227,7 +227,7 @@
 
         /* Hero Section */
         .hero-section {
-            background: linear-gradient(135deg, var(--deep-charcoal) 0%, #1a1a1a 100%);
+            background: linear-gradient(135deg, var(--deep-charcoal) 0%, var(--deep-charcoal) 100%);
             color: white;
             padding: 100px 0;
             text-align: center;
@@ -876,7 +876,7 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="https://contraco.co.kr/" class="logo">
+            <a href="https://contraco.co.kr/" class="logo" id="site-logo">
                 <img src="https://contraco.co.kr/Logo_rectangle.svg" alt="contraco" onerror="this.parentElement.classList.add('logo-failed')">
                 <span class="logo-fallback">contraco</span>
             </a>
@@ -1320,8 +1320,8 @@
                     </div>
                     <div class="company-info">
                         <h4>contraco</h4>
-                        <p>이메일: <a href="mailto:transformation@contraco.net" style="color: #E5E2DD;">transformation@contraco.net</a></p>
-                        <p>전화: <a href="tel:+13129400326" style="color: #E5E2DD;">+1 (312) 940-0326</a></p>
+                        <p>이메일: <a href="mailto:transformation@contraco.net" style="color: var(--warm-gray-light);">transformation@contraco.net</a></p>
+                        <p>전화: <a href="tel:+13129400326" style="color: var(--warm-gray-light);">+1 (312) 940-0326</a></p>
                     </div>
                 </div>
                 <div class="imprint-section">
@@ -1402,6 +1402,33 @@
             observer.observe(phase);
         });
     </script>
+<script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
+<script>
+    (function() {
+        const logo = document.getElementById('site-logo');
+        if (!logo) return;
+        const img = logo.querySelector('img');
+        if (!img) return;
+        let retryCount = 0;
+        const maxRetries = 2;
+        function retryLoadLogo() {
+            retryCount++;
+            if (retryCount <= maxRetries) {
+                img.src = img.src.split('?')[0] + '?retry=' + retryCount;
+            } else {
+                logo.classList.add('logo-failed');
+            }
+        }
+        img.addEventListener('error', retryLoadLogo);
+        img.addEventListener('load', function() { logo.classList.remove('logo-failed'); });
+    })();
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>
