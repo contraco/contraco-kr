@@ -152,6 +152,7 @@
 
         /* ─── Design tokens (light) ─── */
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -227,7 +228,7 @@
         /* ─── Hero ─── */
         .hero-section {
             background: linear-gradient(135deg, var(--deep-charcoal) 0%, rgba(64,64,64,0.92) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 80px 0;
             text-align: center;
             position: relative;
@@ -250,7 +251,7 @@
 
         .executive-badge {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 8px 16px;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -290,7 +291,7 @@
 
         /* ─── Content sections ─── */
         .content-section { padding: var(--section-padding); }
-        .content-section.white { background: white; }
+        .content-section.white { background: var(--pure-white); }
         .content-section.gray { background: var(--section-cool); }
 
         .article-container { max-width: 800px; margin: 0 auto; }
@@ -328,18 +329,18 @@
         /* ─── Executive insight (red callout) ─── */
         .executive-insight {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 30px 34px;
             border-radius: 6px;
             margin: 40px 0;
         }
 
-        .executive-insight h4 { color: white; margin-bottom: 14px; font-size: 1.15rem; font-weight: 600; }
-        .executive-insight p { color: white; margin: 0; line-height: 1.65; }
+        .executive-insight h4 { color: var(--pure-white); margin-bottom: 14px; font-size: 1.15rem; font-weight: 600; }
+        .executive-insight p { color: var(--pure-white); margin: 0; line-height: 1.65; }
 
         /* ─── Info box (answer/fact) ─── */
         .info-box {
-            background: white;
+            background: var(--pure-white);
             border: 2px solid var(--warm-gray-light);
             border-left: 4px solid var(--primary-red);
             padding: 24px 28px;
@@ -425,7 +426,7 @@
         }
 
         .liability-party {
-            background: white;
+            background: var(--pure-white);
             border: 2px solid var(--warm-gray-light);
             border-radius: 8px;
             padding: 18px 22px;
@@ -468,7 +469,7 @@
 
         .liability-center-node {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             border-radius: 50%;
             width: 80px;
             height: 80px;
@@ -523,7 +524,7 @@
         }
 
         .eu-card {
-            background: white;
+            background: var(--pure-white);
             border-radius: 8px;
             padding: 24px;
             box-shadow: var(--shadow-small);
@@ -575,7 +576,7 @@
         }
 
         .build-card {
-            background: white;
+            background: var(--pure-white);
             border-radius: 6px;
             padding: 28px 32px;
             box-shadow: var(--shadow-small);
@@ -588,7 +589,7 @@
 
         .build-card-num {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             border-radius: 50%;
             width: 44px;
             height: 44px;
@@ -634,7 +635,7 @@
         /* ─── CTA ─── */
         .cta-section {
             background: linear-gradient(135deg, var(--primary-red) 0%, rgba(192,0,0,0.85) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 80px 0;
             text-align: center;
         }
@@ -646,7 +647,7 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: white;
+            background: var(--pure-white);
             color: var(--primary-red);
             padding: 16px 36px;
             border-radius: 4px;
@@ -660,7 +661,7 @@
             transform: translateY(-2px);
             box-shadow: 0 12px 35px rgba(0,0,0,0.2);
             background: #D63E20;
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 

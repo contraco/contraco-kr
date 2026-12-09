@@ -65,6 +65,7 @@
     <style>
         /* CSS Variables - Standard across all contraco pages */
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -257,7 +258,7 @@
 
         .about-section {
             padding: 80px 0;
-            background: white;
+            background: var(--pure-white);
         }
 
         .about-section:nth-child(even) {
@@ -293,7 +294,7 @@
         }
 
         .stat-card {
-            background: white;
+            background: var(--pure-white);
             padding: 30px 25px;
             border-radius: 12px;
             text-align: center;
@@ -325,11 +326,11 @@
         .clients-section {
             padding: 80px 0;
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
         }
 
         .clients-section .section-title {
-            color: white;
+            color: var(--pure-white);
             text-align: center;
         }
 
@@ -362,7 +363,7 @@
         }
 
         .value-card {
-            background: white;
+            background: var(--pure-white);
             padding: 40px 30px;
             border-radius: 12px;
             text-align: center;
@@ -779,10 +780,10 @@
         </section>
 
         <!-- Leadership Section -->
-        <section class="about-section" style="background: white; padding: 80px 0;">
+        <section class="about-section" style="background: var(--pure-white); padding: 80px 0;">
             <div class="container">
                 <h2 class="section-title" style="text-align: center; margin-bottom: 50px;">리더십</h2>
-                <div style="background: white; padding: 50px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin: 0 auto; border-left: 4px solid var(--primary-red);">
+                <div style="background: var(--pure-white); padding: 50px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin: 0 auto; border-left: 4px solid var(--primary-red);">
                     <h3 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 600; margin-bottom: 8px; color: var(--deep-charcoal);"><a href="https://meltke.com" rel="noopener" style="color: inherit; text-decoration: none;">Frank Meltke</a></h3>
                     <div style="font-size: 0.9rem; color: var(--primary-red); font-weight: 600; margin-bottom: 24px; text-transform: uppercase; letter-spacing: 0.05em;">창립자 및 CEO</div>
                     <div style="font-size:0.85em;margin-bottom:24px;color: var(--warm-gray-dark);"><a href="https://bbcglobalminds.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">BBC Global Minds</a> 인사이트 패널리스트</div>
@@ -871,6 +872,20 @@
                 navbar.style.background = 'rgba(248, 246, 243, 0.95)';
                 navbar.style.boxShadow = 'none';
             }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
         });
     </script>
 <script>

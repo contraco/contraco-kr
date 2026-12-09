@@ -106,6 +106,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -245,7 +246,7 @@
         /* Hero */
         .hero-section {
             background: linear-gradient(135deg, var(--deep-charcoal) 0%, rgba(64,64,64,0.92) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 80px 0;
             text-align: center;
             position: relative;
@@ -268,7 +269,7 @@
 
         .executive-badge {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 8px 16px;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -312,7 +313,7 @@
 
         /* Content Sections */
         .content-section { padding: var(--section-padding); }
-        .content-section.white { background: white; }
+        .content-section.white { background: var(--pure-white); }
         .content-section.gray { background: var(--warm-gray-light); }
 
         .article-container { max-width: 800px; margin: 0 auto; }
@@ -410,7 +411,7 @@
 
         .tension-table th {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             padding: 14px 18px;
             text-align: left;
             font-weight: 600;
@@ -431,7 +432,7 @@
         .tag-bank {
             display: inline-block;
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             font-size: 0.78rem;
             font-weight: 600;
             padding: 2px 8px;
@@ -441,7 +442,7 @@
         .tag-platform {
             display: inline-block;
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             font-size: 0.78rem;
             font-weight: 600;
             padding: 2px 8px;
@@ -451,18 +452,18 @@
         /* Insight Box */
         .executive-insight {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 30px;
             border-radius: 8px;
             margin: 40px 0;
         }
 
-        .executive-insight h4 { color: white; margin-bottom: 15px; font-size: 1.2rem; }
-        .executive-insight p { color: white; margin: 0; }
+        .executive-insight h4 { color: var(--pure-white); margin-bottom: 15px; font-size: 1.2rem; }
+        .executive-insight p { color: var(--pure-white); margin: 0; }
 
         /* Info Box */
         .info-box {
-            background: white;
+            background: var(--pure-white);
             border: 2px solid var(--warm-gray-light);
             border-left: 4px solid var(--primary-red);
             padding: 25px;
@@ -484,7 +485,7 @@
         }
 
         .action-card {
-            background: white;
+            background: var(--pure-white);
             border-radius: 8px;
             padding: 24px;
             border-top: 3px solid var(--primary-red);
@@ -559,7 +560,7 @@
         /* CTA */
         .cta-section {
             background: linear-gradient(135deg, var(--primary-red) 0%, rgba(192,0,0,0.85) 100%);
-            color: white;
+            color: var(--pure-white);
             padding: 80px 0;
             text-align: center;
         }
@@ -583,7 +584,7 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: white;
+            background: var(--pure-white);
             color: var(--primary-red);
             padding: 16px 35px;
             border-radius: 4px;
@@ -599,7 +600,7 @@
             transform: translateY(-2px);
             box-shadow: 0 12px 35px rgba(0,0,0,0.2);
             background: #D63E20;
-            color: white;
+            color: var(--pure-white);
             text-decoration: none;
         }
 
